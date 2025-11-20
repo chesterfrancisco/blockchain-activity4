@@ -1,0 +1,65 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "age",
+						"type": "uint256"
+					}
+				],
+				"name": "checkAccess",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/AgeBasedAccess.sol": "AgeBasedAccess"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/AgeBasedAccess.sol": {
+			"keccak256": "0x8ce340e655f98a54624cf46b09448f94dd462dc2baaa4c412252a0ca19c2e186",
+			"license": "GPL-3.0",
+			"urls": [
+				"bzz-raw://6d6572b9c2194444566e8cabe3c38810c6c2f2e9ae62a54d918856741c96c82b",
+				"dweb:/ipfs/QmYf77fVQGXq6LvyYc7eyznXQJ65ReBWciMYFyiUQBntq3"
+			]
+		}
+	},
+	"version": 1
+}

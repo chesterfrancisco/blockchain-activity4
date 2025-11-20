@@ -1,0 +1,65 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "speed",
+						"type": "uint256"
+					}
+				],
+				"name": "checkSpeed",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/SpeedChecker.sol": "SpeedChecker"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/SpeedChecker.sol": {
+			"keccak256": "0xae583466406ad4872e0b796fd05c44a80a4c054fe5f1a024ce60da8485baa4d2",
+			"license": "GPL-3.0",
+			"urls": [
+				"bzz-raw://ed1a29981a0cc2f9e389c794dcc363826a166832aa14d4ef069271f0a47d5c8a",
+				"dweb:/ipfs/QmcqGGHB91ZGjZiuLbGYSePBADsBgU9HmemEmziTgmd2AN"
+			]
+		}
+	},
+	"version": 1
+}

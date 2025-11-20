@@ -1,0 +1,65 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "int256",
+						"name": "temp",
+						"type": "int256"
+					}
+				],
+				"name": "checkTemperature",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/TemperatureCheck.sol": "TemperatureCheck"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/TemperatureCheck.sol": {
+			"keccak256": "0x83dc6ab435b828ae692bcb74383375db7fb94926ce03da0e9d1e92987605804d",
+			"license": "GPL-3.0",
+			"urls": [
+				"bzz-raw://0b7cf49ee4c7fd8ed0f8433cd65eff0d3e488bf11d14c04fbd0d4d6602651992",
+				"dweb:/ipfs/QmS2FUkCkJffJ5wjbpV9Bv9fNzh4hh6rGokuaEzx8VRL5A"
+			]
+		}
+	},
+	"version": 1
+}

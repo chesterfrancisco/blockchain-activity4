@@ -1,0 +1,65 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "score",
+						"type": "uint256"
+					}
+				],
+				"name": "evaluateGrade",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/GradeEvaluator.sol": "GradeEvaluator"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/GradeEvaluator.sol": {
+			"keccak256": "0x6e452134f5f1a7ba3874498d83355d150dd7418be008f202976f26275ab226cd",
+			"license": "GPL-3.0",
+			"urls": [
+				"bzz-raw://6e67ecabdef7b3a9d5607ca8c5672b7baa1b2278a16b1a48f6813d5641baa647",
+				"dweb:/ipfs/QmeA1m97Apf1W5noSWsyjCDo7VSSgKutCL5V1MWsD7H8Ux"
+			]
+		}
+	},
+	"version": 1
+}

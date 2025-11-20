@@ -1,0 +1,65 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "n",
+						"type": "uint256"
+					}
+				],
+				"name": "sumEvenToN",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/PrintEvenNum.sol": "PrintEvenNum"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/PrintEvenNum.sol": {
+			"keccak256": "0xfcc9c1ad51aa5b8eb2037798830f16b6e66d8ce07a6e697ea150a784aab5b40a",
+			"license": "GPL-3.0",
+			"urls": [
+				"bzz-raw://2862314de448106a4f46397474c7be425e268c3f36995f40e91b6facc7906913",
+				"dweb:/ipfs/Qme8Z5S25ZDczEEwH2L6mBFowWLpMDCwjBJmibwUTMk2Xx"
+			]
+		}
+	},
+	"version": 1
+}

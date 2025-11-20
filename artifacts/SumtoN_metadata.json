@@ -1,0 +1,65 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "n",
+						"type": "uint256"
+					}
+				],
+				"name": "sumToN",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/SumtoN.sol": "SumtoN"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/SumtoN.sol": {
+			"keccak256": "0x63a7218fa649751db9b466801e2a3d65371bec3a68b4ae0e75f5721ad042226c",
+			"license": "GPL-3.0",
+			"urls": [
+				"bzz-raw://ce0a9da128ba5526e065076eb04dd729e674fcc740318f61295a10f4b19b0886",
+				"dweb:/ipfs/QmbmSqphYDwdpRRY9YugNnvAjQAb1QWBfUvDhkvp6ABuKb"
+			]
+		}
+	},
+	"version": 1
+}
